@@ -1,5 +1,5 @@
 <a href="https://acecyber.id.vn/en">
-  <img src="https://acecyber.id.vn/og.png" alt="ACE Cyber Security: Engineering a Secure Digital Future" width="100%">
+  <img src="https://raw.githubusercontent.com/ACE-Cybersecurity-Lab/.github/main/profile/banner.png" alt="ACE Cyber Security: Engineering a Secure Digital Future" width="100%">
 </a>
 
 # ACE Cyber Security (ACS)
